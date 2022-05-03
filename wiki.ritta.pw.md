@@ -1,1 +1,0 @@
-[wiki.ritta.pw](wiki.ritta.pw)
